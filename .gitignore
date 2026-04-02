@@ -25,3 +25,6 @@ litellm_config.yaml
 poetry.lock
 .venv
 bun.lockb
+
+*storybook.log
+storybook-static
